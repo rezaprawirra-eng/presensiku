@@ -31,7 +31,7 @@ Akun contoh (kata sandi semua: `password`):
 | Peran | Username |
 |-------|----------|
 | Admin | `admin` |
-| Guru  | `198001012005011001` |
+| Guru  | `123456780` |
 | Siswa | `2025001` |
 
 ## Struktur Berkas
