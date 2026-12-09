@@ -42,7 +42,7 @@ PresensiKu membantu sekolah mencatat kehadiran siswa secara digital menggunakan 
 
 | Sesi Presensi (Guru) | Dashboard Siswa |
 |:---:|:---:|
-| ![Dasboard Guru](guru.png) | ![Dashboard Siswa](siswa.php) |
+| ![Dasboard Guru](guru.png) | ![Dashboard Siswa](siswa.png) |
 
 ## Instalasi
 
